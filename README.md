@@ -5,6 +5,8 @@
 | | |
 |---|---|
 | **Sinh viên** | Nguyễn Tấn Trường – MSSV 110124204 – Lớp DA24TTC |
+| **Email** | truongtvltv7@gmail.com |
+| **Điện thoại** | 0896400596 |
 | **GVHD** | ThS. Phan Thị Phương Nam |
 | **Phương pháp** | Phân tích phương sai (ANOVA) nhiều yếu tố |
 | **Công cụ** | Python, Google Colab (pandas, SciPy, statsmodels, Matplotlib, seaborn) |
@@ -22,19 +24,25 @@ Khi đã tính đến các đặc điểm khác của người lao động, **ng
 ## Cấu trúc thư mục
 
 ```
-├── notebook/        Notebook phân tích (chạy trên Google Colab)
-├── data/            Hai tệp dữ liệu đầu vào (10.000 dòng × 14 cột)
-├── hinh_anh/        Các biểu đồ kết quả xuất từ notebook
-├── bao_cao/         Báo cáo đồ án (Word và PDF)
-└── thuyet_trinh/    Slide thuyết trình (15 slide) và kịch bản 15 phút
+├── progress-report/      Báo cáo tiến độ
+├── setup/                Hướng dẫn cài đặt, requirements.txt
+│   └── data/             Dữ liệu thử tương ứng với kết quả trong báo cáo
+├── src/                  Mã nguồn: notebook ANOVA nhiều yếu tố
+│   └── output/hinh_anh/  Biểu đồ kết quả do notebook vẽ
+└── thesis/               Tài liệu đồ án
+    ├── doc/              Báo cáo dạng Word (.docx)
+    ├── pdf/              Báo cáo dạng PDF
+    ├── abs/              Slide thuyết trình (.pptx) và kịch bản thuyết trình
+    └── refs/             Danh mục tài liệu tham khảo
 ```
 
-## Cách chạy
+## Cách chạy nhanh
 
-1. Mở `notebook/ANOVA_Nhieu_Yeu_To.ipynb` trên [Google Colab](https://colab.research.google.com/).
+1. Mở `src/ANOVA_Nhieu_Yeu_To.ipynb` trên [Google Colab](https://colab.research.google.com/).
 2. Chọn **Runtime → Run all** (Ctrl + F9).
-3. Ở ô **Bước 0**, bấm **Choose Files** và chọn hai tệp trong thư mục `data/`.
-4. Các ô còn lại tự chạy, in bảng, vẽ biểu đồ và sinh phần giải thích. Ô cuối tải về tệp `Ket_Qua_ANOVA_Nhieu_Yeu_To.xlsx`.
+3. Ở ô **Bước 0**, bấm **Choose Files** và chọn hai tập tin trong `setup/data/`.
+
+Hướng dẫn chi tiết (kể cả chạy trên máy cá nhân): xem [`setup/HUONG_DAN_CAI_DAT.md`](setup/HUONG_DAN_CAI_DAT.md).
 
 ## Quy trình phân tích
 
@@ -56,7 +64,7 @@ Khi đã tính đến các đặc điểm khác của người lao động, **ng
 - **ANOVA ba yếu tố:** ngành nghề chỉ tạo khác biệt ở nhóm thu nhập cao (p = 0,002), không ở nhóm thu nhập thấp (p = 0,875).
 - **Hàm ý:** chính sách nhà ở xã hội cho người thu nhập thấp nên dựa vào thu nhập, tình trạng chưa có nhà và hoàn cảnh cụ thể, thay vì ưu tiên theo ngành nghề.
 
-![Tổng hợp p-value](hinh_anh/09_tong_hop_p_value.png)
+![Tổng hợp p-value](src/output/hinh_anh/09_tong_hop_p_value.png)
 
 ## Nguồn dữ liệu
 
