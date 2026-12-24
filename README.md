@@ -32,7 +32,7 @@ Khi đã tính đến các đặc điểm khác của người lao động, **ng
 └── thesis/               Tài liệu đồ án
     ├── doc/              Báo cáo dạng Word (.docx)
     ├── pdf/              Báo cáo dạng PDF
-    ├── abs/              Slide thuyết trình (.pptx) và kịch bản thuyết trình
+    ├── abs/              Slide (.pptx), poster (.pdf)
     └── refs/             Danh mục tài liệu tham khảo
 ```
 
